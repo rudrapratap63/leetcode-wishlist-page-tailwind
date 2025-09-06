@@ -25,7 +25,7 @@ function QuestionList() {
    ];
 
    return (
-      <div className='bg-primary py-2 pb-10'>
+      <div className='bg-primary py-2 lg:w-[60%]` pb-10'>
          <div className='flex items-center m-4 gap-2'>
             <button className='flex items-center p-1.5 px-4 rounded-4xl bg-white space-x-2'>
                <Filter strokeWidth={3} size={18} />
